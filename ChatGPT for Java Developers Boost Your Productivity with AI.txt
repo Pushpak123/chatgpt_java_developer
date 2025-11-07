@@ -1,0 +1,81 @@
+===========================================================================================
+
+ChatGPT for Java Developers Boost Your Productivity with AI 
+
+
+
+Step to search :->
+
+1>generate the crud rest api using spring boot 3,spring data jpa,mysql database
+Entity:->User :->id,firstName,lastName,email,dateOfBirth
+UserDto:->transfer that data between client and server
+UserMapper:->transfer the entity User to UserDto and viceversa
+Repository:->using spring data jpa
+Service:->interface and implementation
+Controller:->crud rest apis
+
+
+
+
+
+
+2>create REST client to test CRUD REST APIS using webclient class :->
+
+3>generate the exception handling code using @restcontrolleradvice and @exceptionhandler anotaion :->
+
+4>generate the swagger style documentation for crud rest apis in usermanagement project use the lastest version of swagger(spring doc) :->
+http://localhost:8080/swagger-ui/index.html
+
+5>generate the code step by step for junit test cases for the service layer using mockito :->
+
+6>generate the junit test cases for controller layer keep all the junit test cases in single class using mockmvc :->
+
+7>generate the code for integration test for spring boot rest apis continue using same usermanagement project its has controller,service,repository layer
+and mysql database :->
+
+
+
+
+=========================================================================================
+
+create a meeting agenda for 30 min team meeting on project update include section for q/a :->
+
+validation:->
+
+use regex expression to validate phone pattern (123)456-7890  in java:->  ^\(\d{3}\)\d{3}-\d{4}$
+
+regex pattern to extract IPV4 address in java:->
+
+regex to replace multiple spaces in text with single space in java :->
+
+
+==========================================================================================
+
+https://platform.openai.com/docs/api-reference/admin-api-keys
+
+postman:->request:->
+post :->https://api.openai.com/v1/chat/completions :->
+authorization bearer token:->
+
+{
+    "model": "gpt-4o-mini",
+    "messages": [
+   
+      {
+        "role": "user",
+        "content": "what is spring boot"
+      }
+    ]
+  }
+========================================================================================
+
+http://localhost:8080/api/chat  :->post:->
+
+{
+    "prompt":"what is spring boot"
+}
+
+
+====================================================================================
+
+
