@@ -52,10 +52,19 @@ regex to replace multiple spaces in text with single space in java :->
 ==========================================================================================
 
 https://platform.openai.com/docs/api-reference/admin-api-keys
+<<<<<<< HEAD
 
 postman:->request:->
 post :->https://api.openai.com/v1/chat/completions :->
 authorization bearer token:->
+=======
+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
+
+postman:->request:->
+post :->https://api.openai.com/v1/chat/completions :->
+authorization bearer token:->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
+
+>>>>>>> ec396418 (ChatGPT for Java Developers Boost Your Productivity with AI)
 
 {
     "model": "gpt-4o-mini",
